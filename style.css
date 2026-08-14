@@ -1,0 +1,438 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(135deg, #f0fff4, #eff8ff, #fffbea);
+    color: #17324d;
+    min-height: 100vh;
+}
+
+
+/* ================= HEADER ================= */
+
+header {
+    height: 75px;
+    background: linear-gradient(
+        90deg,
+        #0b8f55,
+        #0879c9
+    );
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 0 7%;
+
+    color: white;
+
+    box-shadow: 0 4px 15px rgba(0,0,0,0.12);
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.header-badge {
+    background: #ffd43b;
+    color: #17324d;
+
+    padding: 10px 18px;
+
+    border-radius: 25px;
+
+    font-weight: bold;
+}
+
+
+/* ================= MAIN ================= */
+
+main {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+
+/* ================= HERO ================= */
+
+.hero {
+    text-align: center;
+    padding: 55px 20px 40px;
+    position: relative;
+}
+
+.hero h1 {
+    font-size: 42px;
+    margin-bottom: 15px;
+
+    background: linear-gradient(
+        90deg,
+        #07864f,
+        #087bc9
+    );
+
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.hero p {
+    font-size: 18px;
+    color: #526575;
+}
+
+.yellow-dot {
+    width: 25px;
+    height: 25px;
+
+    background: #ffd43b;
+
+    border-radius: 50%;
+
+    position: absolute;
+    top: 30px;
+    right: 20%;
+}
+
+
+/* ================= OPTIONS ================= */
+
+.options-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+
+    margin-bottom: 35px;
+}
+
+.option-card {
+    background: white;
+
+    border-radius: 25px;
+
+    padding: 35px;
+
+    text-align: center;
+
+    box-shadow:
+        0 10px 35px rgba(0,0,0,0.08);
+
+    transition: 0.3s;
+
+    border-top: 7px solid #0b8f55;
+}
+
+.option-card:hover {
+    transform: translateY(-6px);
+}
+
+.upload-card {
+    border-top-color: #087bc9;
+}
+
+.icon-circle {
+    width: 75px;
+    height: 75px;
+
+    margin: auto;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 50%;
+
+    font-size: 35px;
+}
+
+.green {
+    background: #d9f8e8;
+}
+
+.blue {
+    background: #dceeff;
+}
+
+.option-card h2 {
+    margin: 18px 0 10px;
+    font-size: 25px;
+}
+
+.option-card p {
+    color: #697a88;
+    margin-bottom: 20px;
+}
+
+
+/* ================= BUTTONS ================= */
+
+.btn,
+.upload-btn {
+    border: none;
+
+    padding: 13px 22px;
+
+    border-radius: 10px;
+
+    font-size: 16px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    display: inline-block;
+
+    margin: 5px;
+
+    transition: 0.3s;
+}
+
+.green-btn {
+    background: #0b8f55;
+    color: white;
+}
+
+.green-btn:hover {
+    background: #066b40;
+}
+
+.red-btn {
+    background: #e74c3c;
+    color: white;
+}
+
+.red-btn:hover {
+    background: #c0392b;
+}
+
+.upload-btn {
+    background: #087bc9;
+    color: white;
+}
+
+.upload-btn:hover {
+    background: #055b98;
+}
+
+button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+
+/* ================= CAMERA ================= */
+
+#camera-container {
+    margin-top: 20px;
+}
+
+#camera-container canvas {
+    width: 100% !important;
+    max-width: 400px;
+
+    border-radius: 18px;
+
+    border: 5px solid #ffd43b;
+
+    display: block;
+    margin: auto;
+}
+
+
+/* ================= UPLOAD IMAGE ================= */
+
+#preview-container {
+    margin-top: 20px;
+}
+
+#uploadedImage {
+    max-width: 100%;
+    max-height: 300px;
+
+    border-radius: 18px;
+
+    display: none;
+
+    margin: auto;
+
+    border: 5px solid #087bc9;
+}
+
+
+/* ================= RESULT ================= */
+
+.result-section {
+    background: white;
+
+    border-radius: 25px;
+
+    padding: 30px;
+
+    margin-bottom: 30px;
+
+    box-shadow: 0 10px 35px rgba(0,0,0,0.08);
+
+    text-align: center;
+}
+
+.result-header {
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    gap: 10px;
+
+    margin-bottom: 20px;
+}
+
+.result-header span {
+    font-size: 30px;
+}
+
+.result-header h2 {
+    font-size: 26px;
+}
+
+#status {
+    display: inline-block;
+
+    padding: 10px 20px;
+
+    background: #fff4bf;
+
+    border-radius: 20px;
+
+    color: #725900;
+
+    font-weight: bold;
+
+    margin-bottom: 20px;
+}
+
+#result {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.attendance-result {
+    background: #d9f8e8;
+
+    border-left: 7px solid #0b8f55;
+
+    padding: 20px;
+
+    border-radius: 15px;
+
+    color: #075c38;
+}
+
+.instruction {
+    color: #7a8995;
+    font-size: 16px;
+}
+
+
+/* ================= PREDICTIONS ================= */
+
+.prediction-section {
+    background: white;
+
+    padding: 30px;
+
+    border-radius: 25px;
+
+    margin-bottom: 40px;
+
+    box-shadow: 0 10px 35px rgba(0,0,0,0.08);
+}
+
+.prediction-section h2 {
+    margin-bottom: 20px;
+}
+
+.prediction-item {
+    margin-bottom: 15px;
+}
+
+.prediction-name {
+    font-weight: bold;
+
+    margin-bottom: 5px;
+}
+
+.progress {
+    width: 100%;
+    height: 12px;
+
+    background: #e9eef2;
+
+    border-radius: 20px;
+
+    overflow: hidden;
+}
+
+.progress-bar {
+    height: 100%;
+
+    background: linear-gradient(
+        90deg,
+        #0b8f55,
+        #087bc9,
+        #ffd43b
+    );
+
+    border-radius: 20px;
+
+    transition: width 0.5s;
+}
+
+
+/* ================= FOOTER ================= */
+
+footer {
+    background: #17324d;
+
+    color: white;
+
+    text-align: center;
+
+    padding: 20px;
+
+    margin-top: 30px;
+}
+
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 768px) {
+
+    header {
+        padding: 0 4%;
+    }
+
+    .logo {
+        font-size: 20px;
+    }
+
+    .header-badge {
+        display: none;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .options-container {
+        grid-template-columns: 1fr;
+    }
+
+    .option-card {
+        padding: 25px;
+    }
+}
